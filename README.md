@@ -10,8 +10,8 @@ Both files must be placed in the correct directory and renamed to **`openclaw.js
 
 | File | Use case | Primary model |
 |------|----------|---------------|
-| `openclaw_Gemini.json` | Cloud inference via Google API | `google/gemini-2.5-flash` |
-| `openclaw_Local.json` | Local inference via Ollama | `qwen3:14b` (self-hosted) |
+| `Example_openclaw_Gemini.json` | Cloud inference via Google API | `google/gemini-2.5-flash` |
+| `Example_openclaw_Local.json` | Local inference via Ollama | `qwen3:14b` (self-hosted) |
 
 ---
 
@@ -168,7 +168,7 @@ All four internal hooks are enabled in both configs:
 
 ## Key Differences Between the Two Files
 
-### `openclaw_Gemini.json` — Cloud Mode (Google Gemini)
+### `Example_openclaw_Gemini.json` — Cloud Mode (Google Gemini)
 
 ```json
 "env": {
@@ -189,7 +189,7 @@ All four internal hooks are enabled in both configs:
 
 ---
 
-### `openclaw_Local.json` — Local Mode (Ollama)
+### `Example_openclaw_Local.json` — Local Mode (Ollama)
 
 ```json
 "models": {
